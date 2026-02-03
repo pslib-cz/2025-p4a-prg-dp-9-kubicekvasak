@@ -1,0 +1,14 @@
+C:\Users\tomas.kubicek.022\source\repos\2025-p4a-prg-dp-9-kubicekvasak\2025-p4a-prg-dp-8-kubicekvasak\ConsoleAppDP\ConsoleAppDP\bin\Debug\net9.0\ConsoleAppDP.exe
+C:\Users\tomas.kubicek.022\source\repos\2025-p4a-prg-dp-9-kubicekvasak\2025-p4a-prg-dp-8-kubicekvasak\ConsoleAppDP\ConsoleAppDP\bin\Debug\net9.0\ConsoleAppDP.deps.json
+C:\Users\tomas.kubicek.022\source\repos\2025-p4a-prg-dp-9-kubicekvasak\2025-p4a-prg-dp-8-kubicekvasak\ConsoleAppDP\ConsoleAppDP\bin\Debug\net9.0\ConsoleAppDP.runtimeconfig.json
+C:\Users\tomas.kubicek.022\source\repos\2025-p4a-prg-dp-9-kubicekvasak\2025-p4a-prg-dp-8-kubicekvasak\ConsoleAppDP\ConsoleAppDP\bin\Debug\net9.0\ConsoleAppDP.dll
+C:\Users\tomas.kubicek.022\source\repos\2025-p4a-prg-dp-9-kubicekvasak\2025-p4a-prg-dp-8-kubicekvasak\ConsoleAppDP\ConsoleAppDP\bin\Debug\net9.0\ConsoleAppDP.pdb
+C:\Users\tomas.kubicek.022\source\repos\2025-p4a-prg-dp-9-kubicekvasak\2025-p4a-prg-dp-8-kubicekvasak\ConsoleAppDP\ConsoleAppDP\obj\Debug\net9.0\ConsoleAppDP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomas.kubicek.022\source\repos\2025-p4a-prg-dp-9-kubicekvasak\2025-p4a-prg-dp-8-kubicekvasak\ConsoleAppDP\ConsoleAppDP\obj\Debug\net9.0\ConsoleAppDP.AssemblyInfoInputs.cache
+C:\Users\tomas.kubicek.022\source\repos\2025-p4a-prg-dp-9-kubicekvasak\2025-p4a-prg-dp-8-kubicekvasak\ConsoleAppDP\ConsoleAppDP\obj\Debug\net9.0\ConsoleAppDP.AssemblyInfo.cs
+C:\Users\tomas.kubicek.022\source\repos\2025-p4a-prg-dp-9-kubicekvasak\2025-p4a-prg-dp-8-kubicekvasak\ConsoleAppDP\ConsoleAppDP\obj\Debug\net9.0\ConsoleAppDP.csproj.CoreCompileInputs.cache
+C:\Users\tomas.kubicek.022\source\repos\2025-p4a-prg-dp-9-kubicekvasak\2025-p4a-prg-dp-8-kubicekvasak\ConsoleAppDP\ConsoleAppDP\obj\Debug\net9.0\ConsoleAppDP.dll
+C:\Users\tomas.kubicek.022\source\repos\2025-p4a-prg-dp-9-kubicekvasak\2025-p4a-prg-dp-8-kubicekvasak\ConsoleAppDP\ConsoleAppDP\obj\Debug\net9.0\refint\ConsoleAppDP.dll
+C:\Users\tomas.kubicek.022\source\repos\2025-p4a-prg-dp-9-kubicekvasak\2025-p4a-prg-dp-8-kubicekvasak\ConsoleAppDP\ConsoleAppDP\obj\Debug\net9.0\ConsoleAppDP.pdb
+C:\Users\tomas.kubicek.022\source\repos\2025-p4a-prg-dp-9-kubicekvasak\2025-p4a-prg-dp-8-kubicekvasak\ConsoleAppDP\ConsoleAppDP\obj\Debug\net9.0\ConsoleAppDP.genruntimeconfig.cache
+C:\Users\tomas.kubicek.022\source\repos\2025-p4a-prg-dp-9-kubicekvasak\2025-p4a-prg-dp-8-kubicekvasak\ConsoleAppDP\ConsoleAppDP\obj\Debug\net9.0\ref\ConsoleAppDP.dll
